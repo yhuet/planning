@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="../../styles.css">
+    <title>Décembre 2026</title>
+    <script src="../../inscriptions.js"></script>
+</head>
+<body>
+    <h1>Inscriptions Décembre 2026</h1>
+    <section id="howto">
+        <h2>Mode d'emploi</h2>
+        <ol>
+            <li><p>Sélectionnez une activité qui vous intéresse en cliquant dessus, elle se retrouve automatiquement ajoutée dans le formulaire en dessous.</p></li>
+            <li><p>Indiquez votre nom (si besoin avec votre initiale) pour que l'on sache qui souhaite s'inscrire.</p></li>
+            <li><p>Une fois cela fait, utilisez le bouton <strong>Valider</strong>.</p></li>
+            <li><p>Pour recommencer, ou pour le faire pour quelqu'un d'autre, utilisez le bouton <strong>Effacer</strong>.</p></li>
+        </ol>
+    </section>
+    <section id="planning">
+        <h2>Inscriptions</h2>
+        <form id="planning__form" method="get" action="mailto:">
+            <table id="planning__calendar">
+                <thead>
+                    <tr>
+                        <th>Lundi</th>
+                        <th>Mardi</th>
+                        <th>Mercredi</th>
+                        <th>Jeudi</th>
+                        <th>Vendredi</th>
+                        <th>Samedi</th>
+                        <th>Dimanche</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="planning__row">
+                        <td class="activity greyed"></td>
+                        <td class="activity"><span class="day-number">01</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">02</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">03</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">04</span><label for="activity-20261204"><div class="activity__container"><input type="checkbox" name="activity-20261204" class="activity__checkbox" id="activity-20261204" data-aid="20261204" data-atitle="Exposition Eva Gonzales"><h4 class="activity__title">Exposition Eva Gonzales</h4><p class="activity__text">11h30 - Petit Palais</p></div></label></td>                        <td class="activity"><span class="day-number">05</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">06</span><div class="activity__container"></div></td>
+                    </tr>
+                    <tr class="planning__row">
+                        <td class="activity"><span class="day-number">07</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">08</span><label for="activity-20261208"><div class="activity__container"><input type="checkbox" name="activity-20261208" class="activity__checkbox" id="activity-20261208" data-aid="20261208" data-atitle="Aisance aquatique"><h4 class="activity__title">Aisance aquatique</h4><p class="activity__text">13h30 à la piscine</p></div></label></td>
+                        <td class="activity"><span class="day-number">09</span><label for="activity-20261209"><div class="activity__container"><input type="checkbox" name="activity-20261209" class="activity__checkbox" id="activity-20261209" data-aid="20261209" data-atitle="Cirque"><h4 class="activity__title">CIRQUE : Fratellini / Rond (e)</h4><p class="activity__text">13h30 au SAVS<br>(Participation : 3€)</p></div></label></td>
+                        <td class="activity"><span class="day-number">10</span><label for="activity-20261210a"><div class="activity__container"><input type="checkbox" name="activity-20261210a" class="activity__checkbox" id="activity-20261210a" data-aid="20261210a" data-atitle="Atelier Cuisine"><h4 class="activity__title">Atelier Cuisine</h4><p class="activity__text">De 10h à 13h45</p></div></label><label for="activity-20261210b"><div class="activity__container"><input type="checkbox" name="activity-20261210b" class="activity__checkbox" id="activity-20261210b" data-aid="20261210b" data-atitle="Gym corporelle"><h4 class="activity__title">Gym corporelle</h4><p class="activity__text">De 14h à 16h</p></div></label></td>
+                        <td class="activity"><span class="day-number">11</span><label for="activity-20261211"><div class="activity__container"><input type="checkbox" name="activity-20261211" class="activity__checkbox" id="activity-20261211" data-aid="20261211" data-atitle="Sport adapté Yoga 1"><h4 class="activity__title">Sport adapté : Yoga</h4><p class="activity__text">De 11h15 à 12h15</p></div></label></td>
+                        <td class="activity"><span class="day-number">12</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">13</span><div class="activity__container"></div></td>
+                    </tr>
+                    <tr class="planning__row">
+                        <td class="activity"><span class="day-number">14</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">15</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">16</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">17</span><label for="activity-20261217"><div class="activity__container"><input type="checkbox" name="activity-20261217" class="activity__checkbox" id="activity-20261217" data-aid="20261217" data-atitle="Marché de Noël"><h4 class="activity__title">Marché de Noël à Reims</h4><p class="activity__text">De 9h à 20h<br>(Participation 15€)</p></div></label></td>
+                        <td class="activity"><span class="day-number">18</span><label for="activity-20261218a"><div class="activity__container"><input type="checkbox" name="activity-20261218a" class="activity__checkbox" id="activity-20261218a" data-aid="20261218a" data-atitle="Sport adapté Yoga 2"><h4 class="activity__title">Sport adapté : Yoga</h4><p class="activity__text">De 11h15 à 12h15</p></div></label><label for="activity-20261218b"><div class="activity__container"><input type="checkbox" name="activity-20261218b" class="activity__checkbox" id="activity-20261218b" data-aid="20261218b" data-atitle="Après-midi jeux"><h4 class="activity__title">Après-midi jeux</h4><p class="activity__text">De 14h30 à 17h</p></div></label></td>
+                         <td class="activity"><span class="day-number">19</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">20</span><div class="activity__container"></div></td>
+                    </tr>
+                    <tr class="planning__row">
+                        <td class="activity"><span class="day-number">21</span><label for="activity-20261221"><div class="activity__container"><input type="checkbox" name="activity-20261221" class="activity__checkbox" id="activity-20261221" data-aid="20261221" data-atitle="Atelier Petits Papiers"><h4 class="activity__title">Atelier Petits Papiers</h4><p class="activity__text">De 14h à 15h30</p></div></label></td>
+                        <td class="activity"><span class="day-number">22</span><label for="activity-20261222"><div class="activity__container"><input type="checkbox" name="activity-20261222" class="activity__checkbox" id="activity-20261222" data-aid="20261222" data-atitle="Soirée de Noël"><h4 class="activity__title">Soirée de Noël</h4><p class="activity__text">De 17h à 20h</p></div></label></td>
+                        <td class="activity"><span class="day-number">23</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">24</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">25</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">26</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">27</span><div class="activity__container"></div></td>
+                    </tr>
+                    <tr class="planning__row">
+                        <td class="activity"><span class="day-number">28</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">29</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">30</span><label for="activity-20261230"><div class="activity__container"><input type="checkbox" name="activity-20261230" class="activity__checkbox" id="activity-20261230" data-aid="20261230" data-atitle="Cinéma Le Grand REX"><h4 class="activity__title">Cinéma Le Grand REX</h4><p class="activity__text">12h30 au SAVS<br>(Participation : 5€)</p></div></label></td>
+                        <td class="activity"><span class="day-number">31</span><div class="activity__container"></div></td>
+                        <td class="activity greyed"></td>
+                        <td class="activity greyed"></td>
+                        <td class="activity"></td>
+                    </tr>
+                </tbody>
+            </table>
+            <label for="name">Pour qui ?<input type="text" name="name" id="name" required></label>
+            <label for="signups">Quelles activités ?</label>
+            <textarea name="signups" id="signups" rows="10" required placeholder="Sélectionnez les activités pour remplir ce champ."></textarea>
+            <button type="submit">Valider</button>
+            <button type="reset">Effacer</button>
+            <a href="mailto:SavoieAveyronVaucluseSuisseCharente@gmail.com" id="mailto">Envoyer par email</a>
+        </form>
+    </section>
+</body>
+</html>

@@ -1,0 +1,68 @@
+body {
+    width:1050px;
+    margin:auto;
+    background-color: azure;
+}
+
+#planning__calendar {
+    text-align: center;
+}
+
+.activity {
+    border: 1px solid black;
+    vertical-align: top;
+}
+
+.activity.greyed, .activity:last-child {
+    background-color: lightgray;
+}
+
+.activity__checkbox{
+    display: none;
+}
+
+.activity__container {
+    margin: 1px;
+    border: 3px solid;
+    border-color: azure;
+    box-sizing: border-box;
+    min-height: 122px;
+    min-width: 140px;
+}
+
+.activity:last-child > .activity__container {
+    border-color: lightgray;
+}
+
+.activity:has(> :nth-child(3)) :is(h4, p) {
+    margin: 6px 0;
+}
+
+.activity:has(> :nth-child(3)) .activity__container {
+    min-height: 0px;
+    border-width: 1px;
+    border-color: black;
+    margin: 2px;
+    padding: 1px;
+}
+
+.activity__container:has(.activity__checkbox:checked) {
+    background-color: lightgreen;
+    border-color: green;
+}
+
+.day-number {
+    font-weight: bold;
+}
+
+#name {
+    display: block;
+}
+
+#signups {
+    width: 100%;
+}
+
+#mailto {
+    display: none;
+}
