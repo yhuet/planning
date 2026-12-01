@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="../../styles.css">
+    <title>Décembre 2026</title>
+    <script src="../../inscriptions.js"></script>
+</head>
+<body>
+    <h1>Inscriptions Décembre 2026</h1>
+    <section id="howto">
+        <h2>Mode d'emploi</h2>
+        <ol>
+            <li><p>Sélectionnez une activité qui vous intéresse en cliquant dessus, elle se retrouve automatiquement ajoutée dans le formulaire en dessous.</p></li>
+            <li><p>Indiquez votre nom (si besoin avec votre initiale) pour que l'on sache qui souhaite s'inscrire.</p></li>
+            <li><p>Une fois cela fait, utilisez le bouton <strong>Valider</strong>.</p></li>
+            <li><p>Cliquez sur le lien <em>Envoyer le mail</em> pour créer un mail prérempli.</p></li>
+            <li><p>Pour recommencer, ou pour le faire pour quelqu'un d'autre, utilisez le bouton <strong>Effacer</strong>.</p></li>
+        </ol>
+    </section>
+    <section id="planning">
+        <h2>Inscriptions</h2>
+        <form id="planning__form" method="get" action="mailto:">
+            <table id="planning__calendar">
+                <thead>
+                    <tr>
+                        <th>Lundi</th>
+                        <th>Mardi</th>
+                        <th>Mercredi</th>
+                        <th>Jeudi</th>
+                        <th>Vendredi</th>
+                        <th>Samedi</th>
+                        <th>Dimanche</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="planning__row">
+                        <td class="activity greyed"></td>
+                        <td class="activity"><span class="day-number">01</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">02</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">03</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">04</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">05</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">06</span><div class="activity__container"></div></td>
+                    </tr>
+                    <tr class="planning__row">
+                        <td class="activity"><span class="day-number">07</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">08</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">09</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">10</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">11</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">12</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">13</span><div class="activity__container"></div></td>
+                    </tr>
+                    <tr class="planning__row">
+                        <td class="activity"><span class="day-number">14</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">15</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">16</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">17</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">18</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">19</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">20</span><div class="activity__container"></div></td>
+                    </tr>
+                    <tr class="planning__row">
+                        <td class="activity"><span class="day-number">21</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">22</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">23</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">24</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">25</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">26</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">27</span><div class="activity__container"></div></td>
+                    </tr>
+                    <tr class="planning__row">
+                        <td class="activity"><span class="day-number">28</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">29</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">30</span><div class="activity__container"></div></td>
+                        <td class="activity"><span class="day-number">31</span><div class="activity__container"></div></td>
+                        <td class="activity greyed"></td>
+                        <td class="activity greyed"></td>
+                        <td class="activity"></td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="activity__container"></div>
+            <div class="activity__container"></div>
+            <textarea name="signups" id="signups" rows="10" required placeholder="Sélectionnez les activités pour remplir ce champ."></textarea>
+            <button type="submit">Valider</button>
+            <button type="reset">Effacer</button>
+            <a href="mailto:SavoieAveyronVaucluseSuisseCharente@gmail.com" id="mailto">Envoyer par email</a>
+        </form>
+    </section>
+</body>
+</html>
