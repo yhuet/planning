@@ -47,6 +47,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
         //console.log(form)
 
         mailto.href = mailto_URL.toString()
+        //form.action = mailto_URL.toString()
         mailto.style = "display: inline"
     });
     
