@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", (event) => {
-    console.log("DOM fully loaded and parsed");
+    // console.log("DOM fully loaded and parsed");
 
     function getActivityList(form){
         return form.querySelectorAll(".activity__checkbox:checked")
@@ -16,9 +16,9 @@ document.addEventListener("DOMContentLoaded", (event) => {
             }
         }
     });
-    signups.addEventListener("invalid", (event => {
+    /* signups.addEventListener("invalid", (event => {
         console.log("signups:invalid", event)
-    }))
+    })) */
 
     var mailto = document.getElementById("mailto")
     var href = mailto.attributes.getNamedItem("href")
@@ -41,14 +41,15 @@ document.addEventListener("DOMContentLoaded", (event) => {
 
         //console.log("after: %o", mailto_URL)
         mailto_URL.search = "?subject=" + encodeURIComponent(subject_prefix + username.value) + "&body=" + encodeURIComponent(signups.value)
-        console.log(mailto_URL.toString())
+        // console.log(mailto_URL.toString())
 
         //form.setAttribute("action", mailto_URL.toString())
         //console.log(form)
 
         mailto.href = mailto_URL.toString()
         //form.action = mailto_URL.toString()
-        mailto.style = "display: inline"
+        // mailto.style = "display: inline"
+        mailto.click()
     });
     
 });
