@@ -66,3 +66,7 @@ body {
 #mailto {
     display: none;
 }
+
+#howto ol li:has(ul) p {
+    margin-bottom: 0;
+}
